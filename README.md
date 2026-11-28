@@ -91,12 +91,12 @@ A free account gets 6 core modules on every scan, among them the Rug Pull Probab
 
 ## Inside a scan
 
-Real scans on [defade.org](https://defade.org), 24 October 2026.
+Real scans on [defade.org](https://defade.org), 28 November 2026.
 
 <table>
   <tr>
     <td width="50%" valign="top"><img src="assets/bundle-detection.png" alt="Bundle Detection card"><br><sub><b>Bundle Detection</b>: the groups that bought together at launch and after, what they took and what they still hold</sub></td>
-    <td width="50%" valign="top"><img src="assets/cross-funding-graph.png" alt="Cross-Funding Graph card"><br><sub><b>Cross-Funding Graph</b>: top holders seeded by the same private wallet</sub></td>
+    <td width="50%" valign="top"><img src="assets/token-snipers.png" alt="Token Snipers card"><br><sub><b>Token Snipers</b>: the wallets that bought in the first seconds, which of them one operator ran, and what they still hold</sub></td>
   </tr>
   <tr>
     <td width="50%" valign="top"><img src="assets/fresh-wallets.png" alt="Fresh Wallet Detection card"><br><sub><b>Fresh Wallet Detection</b>: wallets made around the launch, who funded them, and what they did since</sub></td>
@@ -142,7 +142,7 @@ DEFADE follows four rules:
   <a href="https://defade.org/called-it"><img src="assets/flagged-then-fell.jpg" alt="DEFADE's Called It feed: tokens flagged by the score that later collapsed" width="100%"></a>
 </p>
 
-[Called It](https://defade.org/called-it) lists tokens that DEFADE flagged at 45 or more at least 30 minutes before they collapsed, with the score and market cap at the first scan and now. On 24 October 2026 the homepage counted 81,896 tokens flagged by DEFADE, 63,792 of which rugged after the flag.
+[Called It](https://defade.org/called-it) lists tokens that DEFADE flagged at 45 or more at least 30 minutes before they collapsed, with the score and market cap at the first scan and now. On 28 November 2026 the page read 78% of the flagged tokens DEFADE followed as rugged after the flag.
 
 ## Everywhere you trade
 
