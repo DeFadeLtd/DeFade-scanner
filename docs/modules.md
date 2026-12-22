@@ -1,8 +1,8 @@
 # The modules
 
-DeFade runs 34 modules on every scan, on every chain it supports. This page explains what each one shows and how to read it. The [README](../README.md#the-verdict) explains how the findings add up to the verdict.
+DEFADE runs 36 modules, on every chain it supports. This page explains what each one shows and how to read it. The [README](../README.md#the-verdict) explains how the findings add up to the verdict.
 
-A free account gets the 6 core modules on every scan: Rug Pull Probability, Holder Distribution, Liquidity Analysis, Token Lifecycle, and the headline figures of Bundle Detection and Token Snipers. Pro unlocks the other 27.
+A free account gets the 4 core modules on every scan: Rug Pull Probability, Holder Distribution, Liquidity Analysis and Token Lifecycle. Contract Safety also runs in a free scan on the EVM chains. Bronze, Silver and Gold unlock every module.
 
 - [Who holds it](#who-holds-it)
 - [How it launched](#how-it-launched)

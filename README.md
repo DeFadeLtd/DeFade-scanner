@@ -87,7 +87,7 @@ Pools, burn addresses, lockers, exchange wallets and contracts are labelled firs
 
 The scan header also carries the token's social links and its X community account.
 
-A free account gets 6 core modules on every scan, among them the Rug Pull Probability, Holder Distribution and Liquidity Analysis. Bronze, Silver and Gold unlock every module, Bundle Detection and Token Snipers among them.
+A free account gets 4 core modules on every scan: Rug Pull Probability, Holder Distribution, Liquidity Analysis and Token Lifecycle. Bronze, Silver and Gold unlock every module, Bundle Detection and Token Snipers among them.
 
 ## Inside a scan
 
@@ -117,7 +117,7 @@ The worst tier sets the band, and the findings' weights place the score inside i
 
 | Score | Verdict |
 |---|---|
-| 0–20 | `PROBABLY SAFE` |
+| 0–20 | `FEW RED FLAGS` |
 | 21–44 | `SOME RISK` |
 | 45–59 | `ELEVATED RISK` |
 | 60–74 | `HIGH RISK` |
@@ -151,7 +151,7 @@ DEFADE follows four rules:
 | **[defade.org](https://defade.org)** | The full scan, every module, nothing to install |
 | **[Chrome extension](https://chromewebstore.google.com/detail/defade-%E2%80%94-solana-rug-pull/omcpnfjfaedbkakmnmbfjfmdnbpninof)** | A risk badge next to tokens on trading terminals, explorers and charts, and a side panel to scan without leaving the page |
 | **[iOS](https://apps.apple.com/gb/app/defade/id6760209482) and [Android](https://play.google.com/store/apps/details?id=org.defade.app)** | The scanner on your phone |
-| **[Telegram bot](https://t.me/DeFadeAnalyzerBot)** | `/scan` any token on any chain. With Pro, Crew Radar (`/radar on`) alerts you when hands DEFADE has seen before launch a new token on pump.fun, bonk.fun and the other Raydium LaunchLab launchpads, Meteora's bonding curve (Jupiter Studio and others) or boop.fun, or on four.meme, flap.sh, Clanker, Zora and the Pons launchpads on BSC, Base, Ethereum, Robinhood and Arc, with where their launches usually peaked, and `/top` follows a token to that peak |
+| **[Telegram bot](https://t.me/DeFadeAnalyzerBot)** | `/scan` any token on any chain. With Silver or Gold, Crew Radar (`/radar on`) alerts you when hands DEFADE has seen before launch a new token on pump.fun, bonk.fun and the other Raydium LaunchLab launchpads, Meteora's bonding curve (Jupiter Studio and others) or boop.fun, or on four.meme, flap.sh, Clanker, Zora and the Pons launchpads on BSC, Base, Ethereum, Robinhood and Arc, with where their launches usually peaked, and `/top` follows a token to that peak |
 | **[REST API](https://defade.org/api-docs)** | 30 endpoints, every chain on every plan; a free 7-day trial key opens six of them |
 | **[MCP connector](https://defade.org/api-docs#mcp)** | AI assistants run real DEFADE scans inside the conversation: 15 read-only tools at `https://api.defade.org/mcp` |
 
@@ -172,7 +172,7 @@ DEFADE follows four rules:
 |---|---|---|---|---|
 | **Price** | $0 | $59 a month | $89 a month | $169 a month |
 | **Scans** | 3 tokens a day | 250 a month | 600 a month | 1,500 a month |
-| **Modules** | 6 core modules | All 36 | All 36 | All 36 |
+| **Modules** | 4 core modules | All 36 | All 36 | All 36 |
 
 Pay by card or in USDC on Solana, or in the iOS and Android apps. Full details on the [pricing page](https://defade.org/pricing).
 
@@ -207,10 +207,10 @@ From the [whitepaper](https://defade.org/whitepaper#roadmap).
 - [x] Trader tools: Exit Playbook, Insider Profit Pressure and Position Stress Test
 - [x] Crew Radar on Telegram: an alert when known hands launch, and at their usual top
 - [x] The trader tools on the API and on the extension badge
+- [x] DEFADE Signals: a discovery feed that surfaces evidence of real attention, never buy calls (Silver and Gold)
 
 **In progress**
 
-- [ ] DEFADE Signals: a discovery feed that surfaces evidence of real attention, never buy calls (internal testing)
 - [ ] Quick snipe checker, multi-wallet dashboard and a webhook API
 
 **Next**
@@ -241,6 +241,6 @@ Found a security problem? Please don't open an issue; see [SECURITY.md](SECURITY
 
 ## License
 
-The code in [`examples/`](examples) is MIT licensed: use it however you like. Everything else in this repository, including the text, images and the DEFADE name and logo, is © 2026 DeFade Ltd, all rights reserved. See [LICENSE](LICENSE).
+The code in [`examples/`](examples) is MIT licensed: use it however you like. Everything else in this repository, including the text, images and the DEFADE name and logo, is © 2026 DEFADE Ltd, all rights reserved. See [LICENSE](LICENSE).
 
-DeFade Ltd is registered in England and Wales, Company No. 17136143. DEFADE reports on-chain evidence; it is not financial advice.
+DEFADE Ltd is registered in England and Wales, Company No. 17136143. Registered office: 75 Battersea Park Road, London, SW8 4DA, United Kingdom. DEFADE reports on-chain evidence; it is not financial advice.

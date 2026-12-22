@@ -12,8 +12,8 @@ It is a remote server over streamable HTTP. Add it as a custom connector in any 
 
 Send a key in the `x-api-key` header. A client that can't set headers can append `?api_key=YOUR_KEY` to the URL instead. Two kinds of key work:
 
-- **A DeFade API key** (`df_…`). Every tool call is metered against the key's plan exactly like a REST call: same endpoints, chains, units and rate limits. See [api.md](api.md).
-- **The connector key included with DeFade Pro.** Issue it from your [dashboard](https://defade.org/dashboard). It spends your plan's monthly scan allowance.
+- **A DEFADE API key** (`df_…`) on Starter, Growth, Pro or Enterprise, or a trial key. Every tool call is metered against the key's plan exactly like a REST call: same endpoints, chains, units and rate limits. See [api.md](api.md).
+- **The connector key included with Silver and Gold.** Issue it from your [dashboard](https://defade.org/dashboard). It spends your plan's monthly scan allowance.
 
 Connecting and listing the tools work without a key. The scan tools answer with instructions to get one until you supply it.
 

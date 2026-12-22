@@ -7,8 +7,8 @@
 | Command | What it does |
 |---|---|
 | `/scan <address>` | A full risk analysis of any token, on any chain DeFade supports. Pasting an address works too |
-| `/radar on` · `/radar off` | Start or stop Crew Radar alerts (Pro, below) |
-| `/top <address>` | Follow a token and get a message as it nears its crew's usual top (Pro). On an EVM chain, add the chain if the bot can't find it: `/top 0x… base` |
+| `/radar on` · `/radar off` | Start or stop Crew Radar alerts (Silver and Gold, below) |
+| `/top <address>` | Follow a token and get a message as it nears its crew's usual top (Silver and Gold). On an EVM chain, add the chain if the bot can't find it: `/top 0x… base` |
 | `/top` | The tokens you follow |
 | `/untop <address>` | Stop following a token |
 | `/trending` | Trending Solana tokens |
@@ -21,7 +21,8 @@ A scan comes back as one message: a card image, then the token, its verdict, cha
 ## Free and Pro
 
 - **Free:** 3 scans a day in the [DeFade community](https://t.me/DeFadeChat).
-- **Pro:** scans in a private chat with the bot, the Pro modules on every card, and Crew Radar.
+- **Bronze, Silver and Gold:** scans in a private chat with the bot, and the Pro modules on every card.
+- **Silver and Gold:** Crew Radar and `/top` too.
 
 To link Pro, send `/connect`, then paste the 6-digit code from your dashboard as a reply.
 
