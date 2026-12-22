@@ -122,11 +122,13 @@ It answers within a time budget, 5 seconds by default. Modules that haven't fini
 
 | `rugScore` | `verdict` |
 |---|---|
-| 0–24 | `PROBABLY SAFE` |
-| 25–44 | `SOME RISK` |
+| 0–20 | `PROBABLY SAFE` |
+| 21–44 | `SOME RISK` |
 | 45–59 | `ELEVATED RISK` |
 | 60–74 | `HIGH RISK` |
 | 75–100 | `EXTREME RISK` |
+
+On defade.org the lowest band reads `FEW RED FLAGS`; the API keeps `PROBABLY SAFE`, so your code reads the value it always has.
 
 `verdict` can also be a state that replaces the band: `RUGGED / DEAD`, `ABANDONED / DEAD`, or `NEVER BONDED` (Solana).
 
