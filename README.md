@@ -241,6 +241,6 @@ Found a security problem? Please don't open an issue; see [SECURITY.md](SECURITY
 
 ## License
 
-The code in [`examples/`](examples) is MIT licensed: use it however you like. Everything else in this repository, including the text, images and the DEFADE name and logo, is © 2026 DEFADE Ltd, all rights reserved. See [LICENSE](LICENSE).
+The code in [`examples/`](examples) is MIT licensed: use it however you like. Everything else in this repository, including the text, images and the DEFADE name and logo, is © 2026-2027 DEFADE Ltd, all rights reserved. See [LICENSE](LICENSE).
 
 DEFADE Ltd is registered in England and Wales, Company No. 17136143. DEFADE reports on-chain evidence; it is not financial advice.
